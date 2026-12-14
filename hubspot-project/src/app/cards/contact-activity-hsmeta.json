@@ -1,0 +1,11 @@
+{
+  "uid": "nuage_contact_activity",
+  "type": "card",
+  "config": {
+    "name": "Nuage Call",
+    "description": "Recent Nuage Call calls, texts and voicemails with this contact, plus a quick SMS composer.",
+    "location": "crm.record.sidebar",
+    "entrypoint": "/app/cards/ContactActivity.jsx",
+    "objectTypes": ["contacts"]
+  }
+}

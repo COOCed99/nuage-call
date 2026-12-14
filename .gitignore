@@ -1,0 +1,14 @@
+node_modules
+dist
+.DS_Store
+server/public
+vite.config.ts.*
+*.tar.gz
+/generated-artifacts/
+# Local secrets
+.env
+.env.*
+!.env.example
+
+# Zoho web-to-lead form ids (kept on the server)
+server/zoho-webform.json

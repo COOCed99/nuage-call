@@ -1,0 +1,45 @@
+{
+  "uid": "nuage_call",
+  "type": "app",
+  "config": {
+    "name": "Nuage Call",
+    "description": "Calling and texting for HubSpot. Click-to-call from any record, answer inbound calls inside HubSpot, log call outcomes, and see every call and text on the contact timeline. Built and supported by Nuage Concepts, a HubSpot operations practice.",
+    "distribution": "marketplace",
+    "isUserLevel": false,
+    "auth": {
+      "type": "oauth",
+      "redirectUrls": [
+        "https://call.nuageconcepts.com/api/auth/hubspot/callback",
+        "https://call.nuageconcepts.com/auth/hubspot/callback",
+        "REPLACE_WITH_BASE_URL/api/auth/hubspot/callback",
+        "REPLACE_WITH_BASE_URL/auth/hubspot/callback"
+      ],
+      "requiredScopes": [
+        "oauth",
+        "crm.objects.contacts.read",
+        "crm.objects.contacts.write",
+        "crm.objects.owners.read",
+        "crm.lists.read",
+        "crm.schemas.contacts.read"
+      ],
+      "optionalScopes": [],
+      "conditionallyRequiredScopes": []
+    },
+    "permittedUrls": {
+      "fetch": [
+        "https://call.nuageconcepts.com/api/hubspot/ext",
+        "REPLACE_WITH_BASE_URL/api/hubspot/ext"
+      ],
+      "iframe": [
+        "https://call.nuageconcepts.com/hubspot",
+        "REPLACE_WITH_BASE_URL/hubspot"
+      ],
+      "img": []
+    },
+    "support": {
+      "supportEmail": "support@nuageconcepts.com",
+      "documentationUrl": "https://call.nuageconcepts.com/docs",
+      "supportUrl": "https://call.nuageconcepts.com/support"
+    }
+  }
+}
